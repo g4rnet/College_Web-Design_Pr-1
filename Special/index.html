@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>HTML &amp; CSS Practice — College Tasks</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link
+	href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap"
+	rel="stylesheet"
+	/>
+	<link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+	<!-- Decorative background blobs (purely visual, hidden from assistive tech) -->
+	<div class="blob blob-1" aria-hidden="true"></div>
+	<div class="blob blob-2" aria-hidden="true"></div>
+
+	<div class="container">
+
+	<!-- ── Page header ── -->
+	<header>
+		<span class="label">HTML &amp; CSS Practice</span>
+		<h1>Web Dev<br><span>Tasks</span></h1>
+		<p class="subtitle">
+		Five practical assignments covering core HTML &amp; CSS fundamentals —
+		from headings to layers.
+		</p>
+	</header>
+
+	<!-- ── Main content ── -->
+	<main>
+		<!-- Task navigation list -->
+		<nav aria-label="Task list">
+		<ol class="tasks">
+
+		<li>
+			<a class="task-link" href="Task1/index.html">
+				<span class="task-num" aria-hidden="true">01</span>
+					<article class="task-body">
+						<h2 class="task-title">Headings</h2>
+						<p class="task-desc">All six heading levels: h1 – h6 with hierarchy and visual contrast.</p>
+							<ul class="task-tags" aria-label="Tags">
+								<li><span class="tag">h1–h6</span></li>
+								<li><span class="tag">typography</span></li>
+								<li><span class="tag">structure</span></li>
+							</ul>
+					</article>
+				<span class="task-arrow" aria-hidden="true">→</span>
+			</a>
+		</li>
+
+		<li>
+			<a class="task-link" href="Task2/index.html">
+				<span class="task-num" aria-hidden="true">02</span>
+					<article class="task-body">
+						<h2 class="task-title">Basic Markup</h2>
+						<p class="task-desc">Paragraphs, inline formatting: bold, italic, underline, blockquote, hr.</p>
+							<ul class="task-tags" aria-label="Tags">
+								<li><span class="tag">p</span></li>
+								<li><span class="tag">b / i / u</span></li>
+								<li><span class="tag">blockquote</span></li>
+							</ul>
+					</article>
+				<span class="task-arrow" aria-hidden="true">→</span>
+			</a>
+		</li>
+
+		<li>
+			<a class="task-link" href="Task3/index.html">
+				<span class="task-num" aria-hidden="true">03</span>
+					<article class="task-body">
+						<h2 class="task-title">About Me</h2>
+						<p class="task-desc">Personal webpage: photo, bio, links, styled with custom CSS.</p>
+							<ul class="task-tags" aria-label="Tags">
+								<li><span class="tag">layout</span></li>
+								<li><span class="tag">img</span></li>
+								<li><span class="tag">links</span></li>
+								<li><span class="tag">CSS</span></li>
+							</ul>
+					</article>
+				<span class="task-arrow" aria-hidden="true">→</span>
+			</a>
+		</li>
+
+		<li>
+			<a class="task-link" href="Task4/index.html">
+				<span class="task-num" aria-hidden="true">04</span>
+					<article class="task-body">
+						<h2 class="task-title">Layers &amp; Positioning</h2>
+						<p class="task-desc">Absolute, relative, fixed positioning; z-index and overlapping layers.</p>
+							<ul class="task-tags" aria-label="Tags">
+								<li><span class="tag">position</span></li>
+								<li><span class="tag">z-index</span></li>
+								<li><span class="tag">div</span></li>
+							</ul>
+					</article>
+				<span class="task-arrow" aria-hidden="true">→</span>
+			</a>
+		</li>
+
+		<li>
+			<a class="task-link" href="Task5/index.html">
+				<span class="task-num" aria-hidden="true">05</span>
+					<article class="task-body">
+						<h2 class="task-title">Lists &amp; Formatting</h2>
+						<p class="task-desc">Ordered, unordered and definition lists with varied inline text formatting.</p>
+							<ul class="task-tags" aria-label="Tags">
+								<li><span class="tag">ul / ol / dl</span></li>
+								<li><span class="tag">sub / sup</span></li>
+								<li><span class="tag">pre / code</span></li>
+							</ul>
+					</article>
+				<span class="task-arrow" aria-hidden="true">→</span>
+			</a>
+		</li>
+
+		</ol>
+		</nav>
+
+		<hr class="divider" />
+
+		<!-- Topics overview -->
+		<section class="topics" aria-labelledby="topics-heading">
+			<h2 id="topics-heading" class="topics-label">Topics covered</h2>
+				<ul class="topic-pills">
+					<li><span class="pill">Headings</span></li>
+					<li><span class="pill">Paragraphs</span></li>
+					<li><span class="pill">Text Formatting</span></li>
+					<li><span class="pill">Hyperlinks</span></li>
+					<li><span class="pill">Images</span></li>
+					<li><span class="pill">Lists</span></li>
+					<li><span class="pill">Positioning</span></li>
+					<li><span class="pill">Layers</span></li>
+					<li><span class="pill">Box Model</span></li>
+					<li><span class="pill">CSS Variables</span></li>
+					<li><span class="pill">Selectors</span></li>
+				</ul>
+		</section>
+	</main>
+
+	<!-- ── Page footer ── -->
+	<footer>
+		<small>HTML &amp; CSS Practice — index.html</small>
+		<small>5 tasks · pure HTML &amp; CSS</small>
+		<small>Makarenko Timur</small>
+	</footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+body {
+	background-color: #1a1a2e;
+	color: #e0d7c6;
+	font-family: 'Merriweather', Georgia, serif;
+	font-size: 18px;
+	border: 5px solid green;
+	margin: 0;
+	padding: 20px;
+}
+
+a:link {
+	color: #f0a500;
+}
+
+a:visited {
+	color: #c77dff;
+}
+
+a:active {
+	color: #ff4d6d;
+}
+
+header {
+	border: 5px solid green;
+	padding: 16px 24px;
+	margin-bottom: 24px;
+}
+
+h1 {
+	font-family: 'Playfair Display', serif;
+	font-size: 2.2em;
+	color: #f0a500;
+	margin: 0;
+}
+
+h2, h3, h4, h5 {
+	font-family: 'Playfair Display', serif;
+	color: #f0a500;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+section {
+	padding: 16px 24px;
+	border-radius: 4px;
+}
+
+section:nth-child(1) {
+	border: 5px solid red;
+}
+
+section:nth-child(2) {
+	border: 5px solid blue;
+}
+
+section:nth-child(3) {
+	border: 5px solid yellow;
+}
+
+section:nth-child(4) {
+	border: 5px solid green;
+}
+
+footer {
+	margin-top: 30px;
+	padding: 12px 24px;
+	border-top: 2px solid #f0a500;
+	color: #aaa;
+	font-size: 0.9em;
+}

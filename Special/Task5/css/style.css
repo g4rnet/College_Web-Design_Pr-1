@@ -1,0 +1,170 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+--bg: #0d0d0d;
+--card: #141414;
+--border: #2a2a2a;
+--accent: #c8a96e;
+--accent2: #7eb8c8;
+--accent3: #c87e7e;
+--text: #e8e2d6;
+--muted: #666;
+}
+
+body {
+background: var(--bg);
+color: var(--text);
+font-family: 'DM Mono', monospace;
+font-size: 13px;
+line-height: 1.8;
+min-height: 100vh;
+padding: 60px 40px;
+max-width: 960px;
+margin: 0 auto;
+}
+
+main {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 24px;
+}
+
+header {
+grid-column: 1 / -1;
+border-bottom: 1px solid var(--border);
+padding-bottom: 32px;
+margin-bottom: 8px;
+}
+
+header h1 {
+font-family: 'Playfair Display', serif;
+font-size: 42px;
+font-weight: 400;
+letter-spacing: -1px;
+color: var(--accent);
+line-height: 1;
+}
+
+header p {
+color: var(--muted);
+margin-top: 8px;
+font-size: 11px;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+.card {
+background: var(--card);
+border: 1px solid var(--border);
+padding: 28px;
+position: relative;
+overflow: hidden;
+animation: fadeUp 0.5s ease both;
+}
+
+.card:nth-child(2) { animation-delay: 0.1s; }
+.card:nth-child(3) { animation-delay: 0.2s; }
+.card:nth-child(4) { animation-delay: 0.3s; }
+.card:nth-child(5) { animation-delay: 0.4s; }
+
+@keyframes fadeUp {
+from { opacity: 0; transform: translateY(16px); }
+to   { opacity: 1; transform: translateY(0); }
+}
+
+.card::before {
+content: '';
+position: absolute;
+top: 0; left: 0;
+width: 3px; height: 100%;
+}
+.card.gold::before  { background: var(--accent); }
+.card.blue::before  { background: var(--accent2); }
+.card.red::before   { background: var(--accent3); }
+
+.card h2 {
+font-family: 'Playfair Display', serif;
+font-size: 16px;
+font-weight: 400;
+color: var(--muted);
+letter-spacing: 2px;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+
+.card.gold h2 { color: var(--accent); }
+.card.blue h2 { color: var(--accent2); }
+.card.red  h2 { color: var(--accent3); }
+
+ul, ol { padding-left: 20px; }
+li { padding: 4px 0; color: var(--text); }
+li::marker { color: var(--muted); }
+
+ul.disc   { list-style-type: disc; }
+ul.circle { list-style-type: circle; }
+ul.square { list-style-type: square; }
+ol.num    { list-style-type: decimal; }
+ol.alpha  { list-style-type: upper-alpha; }
+
+.tag {
+display: inline-block;
+font-size: 10px;
+letter-spacing: 1px;
+text-transform: uppercase;
+padding: 2px 8px;
+border-radius: 2px;
+margin-bottom: 14px;
+}
+.tag.gold  { background: #c8a96e22; color: var(--accent);  border: 1px solid #c8a96e44; }
+.tag.blue  { background: #7eb8c822; color: var(--accent2); border: 1px solid #7eb8c844; }
+.tag.red   { background: #c87e7e22; color: var(--accent3); border: 1px solid #c87e7e44; }
+
+.format-demo {
+grid-column: 1 / -1;
+background: var(--card);
+border: 1px solid var(--border);
+padding: 28px;
+animation: fadeUp 0.5s ease 0.5s both;
+}
+
+.format-demo h2 {
+font-family: 'Playfair Display', serif;
+font-size: 16px;
+font-weight: 400;
+color: var(--muted);
+letter-spacing: 2px;
+text-transform: uppercase;
+margin-bottom: 20px;
+}
+
+.format-row {
+display: flex;
+flex-wrap: wrap;
+gap: 32px;
+align-items: baseline;
+}
+
+.fmt { display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.fmt figcaption { font-size: 10px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+
+big   { font-size: 22px; color: var(--accent); font-family: 'Playfair Display', serif; }
+small { font-size: 10px; color: var(--accent2); }
+b     { color: var(--accent); font-weight: 700; }
+i     { color: var(--accent2); font-style: italic; }
+u     { color: var(--accent3); text-decoration-color: var(--accent3); }
+s     { color: var(--muted); }
+sub   { color: var(--accent2); font-size: 10px; }
+sup   { color: var(--accent3); font-size: 10px; }
+mark  { background: #c8a96e33; color: var(--accent); padding: 1px 4px; }
+code  { background: #1e1e1e; border: 1px solid var(--border); padding: 2px 6px; color: var(--accent2); border-radius: 2px; }
+
+footer {
+grid-column: 1 / -1;
+border-top: 1px solid var(--border);
+padding-top: 20px;
+color: var(--muted);
+font-size: 11px;
+letter-spacing: 1px;
+text-transform: uppercase;
+animation: fadeUp 0.5s ease 0.6s both;
+}
